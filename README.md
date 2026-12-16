@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+# Sonic build with Lovable
 
 This project was built with [Lovable](https://lovable.dev).
 
@@ -20,6 +20,7 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+after you need configurate the api key in open router `https://openrouter.ai/workspaces/default/keys` an create a .env file
 
 ## Built with
 
@@ -27,3 +28,4 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+
